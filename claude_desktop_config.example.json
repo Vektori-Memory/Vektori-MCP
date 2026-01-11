@@ -1,0 +1,13 @@
+{
+    "mcpServers": {
+        "vektori-cortex": {
+            "command": "node",
+            "args": [
+                "C:/Users/laxma/OneDrive/Desktop/vektori_memory/Vektori_cortex/dist/index.js"
+            ],
+            "env": {
+                "VEKTORI_TOKEN": "YOUR_SUPABASE_JWT_HERE"
+            }
+        }
+    }
+}
